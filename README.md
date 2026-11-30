@@ -5,7 +5,7 @@ How to run it
 
 Upload survey.csv to the notebook (decentralization analysis.ipynb).
 
-Create an outputs/ folder and put these four files in it:
+Create a folder named 'outputs' and put these four files in it:
 * api_samples_offices.csv
 * geocode_qa.csv
 * respondent_level_results.csv
